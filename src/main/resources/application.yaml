@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Ecommerce
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce
+
+server:
+  port: 8080
+
+mock:
+  payment:
+    callbackDelayMs: 3000
+    webhookUrl: http://localhost:${server.port}/api/webhooks/payment
+    defaultStatus: SUCCESS
